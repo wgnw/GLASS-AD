@@ -1,0 +1,9 @@
+{
+    "type": true,
+    "host_ip": "172.16.30.9",
+    "port": "9000",
+    "payload": "40960",
+    "sock_timeout": "1.0",
+    "conn_timeout": "5.0",
+    "out_dir": "Received"
+}
